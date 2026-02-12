@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head>
+  <title>Arrow Function Example</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 50px;">
+
+  <h1>Random Number Generator</h1>
+
+  <p>Click the button to generate a random number between 1 and 100.</p>
+
+  <!-- Button -->
+  <button id="randomBtn">Generate Number</button>
+  <button id="randomBtn2">generate result2</button>
+
+  <!-- Output -->
+  <p id="result" style="font-size: 24px; font-weight: bold; color: #e63946;"></p>
+<!--add the h1 element here-->
+<h1 id="result2"></h1>
+  <script>
+    // Arrow function to generate random number and update page
+    const generateRandomNumber = () => {
+      // Math.random() gives 0-1, multiply by 100 and round up
+      const randomNumber = Math.floor(Math.random() * 100) + 1;
+
+      // Display the result
+      document.getElementById("result").textContent = `Your number is: ${randomNumber}`;
+      document.getElementById("result2").textContent = `Your number is: ${randomNumber}`;
+    };
+
+    // Attach arrow function to button click
+    document.getElementById("randomBtn").addEventListener("click", generateRandomNumber);
+    document.getElementById("randomBtn2").addEventListener("click", generateRandomNumber);
+  //identify new button using DOM and add eventlistener
+  </script>
+
+</body></html>
